@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini POS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🍔 Mini POS System</h1>
+
+<div class="container">
+
+    <!-- PRODUCTS -->
+    <div class="products">
+        <h2>Menu</h2>
+
+        <input type="text" id="searchBar" placeholder="Search food...">
+
+        <div class="product-grid">
+
+            <!-- PRODUCT -->
+            <div class="item" data-name="Burger" data-price="50">
+                <img src="C:\Users\ADMIN\Desktop\post\1.jpg">
+                <h3>Burger</h3>
+                <p>₱50</p>
+            </div>
+
+            <div class="item" data-name="Fries" data-price="30">
+                <img src="C:\Users\ADMIN\Desktop\post/2.JFIF">
+                <h3>Fries</h3>
+                <p>₱30</p>
+            </div>
+
+            <div class="item" data-name="Drink" data-price="20">
+                <img src="C:\Users\ADMIN\Desktop\post\3.JFIF">
+                <h3>Drink</h3>
+                <p>₱20</p>
+            </div>
+
+            <div class="item" data-name="Hotdog" data-price="25">
+                <img src="C:\Users\ADMIN\Desktop/OIP.JFIF">
+                <h3>Hotdog</h3>
+                <p>₱25</p>
+            </div>
+
+            <div class="item" data-name="Pizza" data-price="80">
+                <img src="images/pizza.png">
+                <h3>Pizza</h3>
+                <p>₱80</p>
+            </div>
+
+            <div class="item" data-name="Chicken" data-price="90">
+                <img src="images/chicken.png">
+                <h3>Chicken</h3>
+                <p>₱90</p>
+            </div>
+
+            <div class="item" data-name="Ice Cream" data-price="40">
+                <img src="images/icecream.png">
+                <h3>Ice Cream</h3>
+                <p>₱40</p>
+            </div>
+
+            <div class="item" data-name="Coffee" data-price="35">
+                <img src="images/coffee.png">
+                <h3>Coffee</h3>
+                <p>₱35</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CART -->
+    <div class="cart">
+        <h2>Cart</h2>
+        <ul id="cartList"></ul>
+        <h3>Total: ₱<span id="total">0</span></h3>
+        <button id="checkoutBtn">Checkout</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

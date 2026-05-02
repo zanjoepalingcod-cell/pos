@@ -1,0 +1,104 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: white;
+}
+
+/* HEADER */
+h1 {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(90deg, #22c55e, #0ea5e9);
+    color: black;
+    margin: 0;
+}
+
+/* FULL WIDE LAYOUT */
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* MENU - WIDE */
+.products {
+    flex: 3;
+    background: #111827;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* CART - WIDE */
+.cart {
+    flex: 1;
+    background: #111827;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* SEARCH BAR */
+#searchBar {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    background: #1f2937;
+    color: white;
+}
+
+/* PRODUCT GRID (MORE WIDE) */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* PRODUCT CARD */
+.item {
+    background: #1f2937;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #22c55e;
+}
+
+.item img {
+    width: 80px;
+    height: 80px;
+}
+
+/* CART LIST */
+.cart ul {
+    list-style: none;
+    padding: 0;
+}
+
+.cart li {
+    padding: 8px;
+    border-bottom: 1px solid #374151;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #22c55e, #0ea5e9);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
